@@ -1,0 +1,478 @@
+[
+  {
+    "letter": "ا",
+    "name_arabic": "الف",
+    "name_english": "Alif",
+    "name_urdu": "الف",
+    "index": 1,
+    "position_forms": {
+      "isolated": "ا",
+      "initial": "ا",
+      "medial": "ـا",
+      "final": "ـا"
+    },
+    "description": "A vertical stroke, the first letter of the Arabic alphabet. It is one of the simplest letters — a clean, upright line.",
+    "common_mistakes": "Often written too short or curved instead of straight. The stroke should be perfectly vertical.",
+    "tips": "Draw a single confident downward stroke. Keep it straight and avoid curving at the top or bottom.",
+    "similar_letters": ["ل", "ب"]
+  },
+  {
+    "letter": "ب",
+    "name_arabic": "باء",
+    "name_english": "Ba",
+    "name_urdu": "بے",
+    "index": 2,
+    "position_forms": {
+      "isolated": "ب",
+      "initial": "بـ",
+      "medial": "ـبـ",
+      "final": "ـب"
+    },
+    "description": "A horizontal baseline with a slight curve and one dot below. The second letter of the Arabic alphabet.",
+    "common_mistakes": "Placing the dot above instead of below, or making the baseline too curved.",
+    "tips": "Draw a shallow dish shape from right to left, then add one dot below the center.",
+    "similar_letters": ["ت", "ث", "ن"]
+  },
+  {
+    "letter": "ت",
+    "name_arabic": "تاء",
+    "name_english": "Ta",
+    "name_urdu": "تے",
+    "index": 3,
+    "position_forms": {
+      "isolated": "ت",
+      "initial": "تـ",
+      "medial": "ـتـ",
+      "final": "ـت"
+    },
+    "description": "Same shape as Ba but with two dots above instead of one dot below.",
+    "common_mistakes": "Placing dots below or using only one dot. The two dots should be symmetrical.",
+    "tips": "Draw the same shallow dish as Ba, then place two dots symmetrically above.",
+    "similar_letters": ["ب", "ث", "ن"]
+  },
+  {
+    "letter": "ث",
+    "name_arabic": "ثاء",
+    "name_english": "Tha",
+    "name_urdu": "ثے",
+    "index": 4,
+    "position_forms": {
+      "isolated": "ث",
+      "initial": "ثـ",
+      "medial": "ـثـ",
+      "final": "ـث"
+    },
+    "description": "Same shape as Ba and Ta but with three dots above arranged in a triangle.",
+    "common_mistakes": "Using only two dots or misaligning the three dots.",
+    "tips": "Draw the same dish shape, then place three dots above: two side by side and one centered above them.",
+    "similar_letters": ["ب", "ت", "ن"]
+  },
+  {
+    "letter": "ج",
+    "name_arabic": "جيم",
+    "name_english": "Jim",
+    "name_urdu": "جیم",
+    "index": 5,
+    "position_forms": {
+      "isolated": "ج",
+      "initial": "جـ",
+      "medial": "ـجـ",
+      "final": "ـج"
+    },
+    "description": "A curved letter with a hook below the line and one dot inside the curve.",
+    "common_mistakes": "Not extending the tail below the baseline, or misplacing the dot.",
+    "tips": "Draw a curved hook that dips below the line, with the dot placed inside the upper curve.",
+    "similar_letters": ["ح", "خ"]
+  },
+  {
+    "letter": "ح",
+    "name_arabic": "حاء",
+    "name_english": "Ha",
+    "name_urdu": "حے",
+    "index": 6,
+    "position_forms": {
+      "isolated": "ح",
+      "initial": "حـ",
+      "medial": "ـحـ",
+      "final": "ـح"
+    },
+    "description": "Same shape as Jim but without any dot. A dotless letter.",
+    "common_mistakes": "Adding a dot (confusing with Jim or Kha).",
+    "tips": "Draw the same curved hook as Jim but leave it completely without dots.",
+    "similar_letters": ["ج", "خ"]
+  },
+  {
+    "letter": "خ",
+    "name_arabic": "خاء",
+    "name_english": "Kha",
+    "name_urdu": "خے",
+    "index": 7,
+    "position_forms": {
+      "isolated": "خ",
+      "initial": "خـ",
+      "medial": "ـخـ",
+      "final": "ـخ"
+    },
+    "description": "Same shape as Jim and Ha but with one dot above.",
+    "common_mistakes": "Placing the dot inside the curve instead of above it.",
+    "tips": "Draw the same curved hook, then place one dot above the letter.",
+    "similar_letters": ["ج", "ح"]
+  },
+  {
+    "letter": "د",
+    "name_arabic": "دال",
+    "name_english": "Dal",
+    "name_urdu": "دال",
+    "index": 8,
+    "position_forms": {
+      "isolated": "د",
+      "initial": "د",
+      "medial": "ـد",
+      "final": "ـد"
+    },
+    "description": "A small angular shape resembling a wedge or a bent line, slanting to the right.",
+    "common_mistakes": "Making it too rounded (confusing with Ra) or too large.",
+    "tips": "Draw a short angular stroke that bends sharply — like a small tent or wedge shape.",
+    "similar_letters": ["ذ", "ر", "ز"]
+  },
+  {
+    "letter": "ذ",
+    "name_arabic": "ذال",
+    "name_english": "Dhal",
+    "name_urdu": "ذال",
+    "index": 9,
+    "position_forms": {
+      "isolated": "ذ",
+      "initial": "ذ",
+      "medial": "ـذ",
+      "final": "ـذ"
+    },
+    "description": "Same shape as Dal but with one dot above.",
+    "common_mistakes": "Forgetting the dot or placing it below.",
+    "tips": "Draw Dal's shape, then add one dot above the peak.",
+    "similar_letters": ["د", "ر", "ز"]
+  },
+  {
+    "letter": "ر",
+    "name_arabic": "راء",
+    "name_english": "Ra",
+    "name_urdu": "رے",
+    "index": 10,
+    "position_forms": {
+      "isolated": "ر",
+      "initial": "ر",
+      "medial": "ـر",
+      "final": "ـر"
+    },
+    "description": "A gently curving stroke that sweeps downward and to the left, like a smooth ramp.",
+    "common_mistakes": "Making it too angular (confusing with Dal) or too short.",
+    "tips": "Draw a smooth curving stroke — think of a gentle slope going down and to the left.",
+    "similar_letters": ["ز", "د", "ذ"]
+  },
+  {
+    "letter": "ز",
+    "name_arabic": "زاي",
+    "name_english": "Zay",
+    "name_urdu": "زے",
+    "index": 11,
+    "position_forms": {
+      "isolated": "ز",
+      "initial": "ز",
+      "medial": "ـز",
+      "final": "ـز"
+    },
+    "description": "Same shape as Ra but with one dot above.",
+    "common_mistakes": "Placing the dot below or making the base too angular.",
+    "tips": "Draw Ra's smooth curve, then add one dot above.",
+    "similar_letters": ["ر", "د", "ذ"]
+  },
+  {
+    "letter": "س",
+    "name_arabic": "سين",
+    "name_english": "Sin",
+    "name_urdu": "سین",
+    "index": 12,
+    "position_forms": {
+      "isolated": "س",
+      "initial": "سـ",
+      "medial": "ـسـ",
+      "final": "ـس"
+    },
+    "description": "Three small bumps along a baseline, forming a wave-like pattern.",
+    "common_mistakes": "Making uneven bumps or forgetting the baseline connection.",
+    "tips": "Draw three equal, evenly spaced bumps connected by a baseline. Think of three small hills.",
+    "similar_letters": ["ش", "ص", "ض"]
+  },
+  {
+    "letter": "ش",
+    "name_arabic": "شين",
+    "name_english": "Shin",
+    "name_urdu": "شین",
+    "index": 13,
+    "position_forms": {
+      "isolated": "ش",
+      "initial": "شـ",
+      "medial": "ـشـ",
+      "final": "ـش"
+    },
+    "description": "Same three-bump shape as Sin but with three dots above.",
+    "common_mistakes": "Using fewer than three dots or misaligning them.",
+    "tips": "Draw Sin's three bumps, then add three dots symmetrically above.",
+    "similar_letters": ["س", "ص", "ض"]
+  },
+  {
+    "letter": "ص",
+    "name_arabic": "صاد",
+    "name_english": "Sad",
+    "name_urdu": "صاد",
+    "index": 14,
+    "position_forms": {
+      "isolated": "ص",
+      "initial": "صـ",
+      "medial": "ـصـ",
+      "final": "ـص"
+    },
+    "description": "An oval or loop shape with a small bump on the right and a tail extending left.",
+    "common_mistakes": "Making the loop too small or the bump too large.",
+    "tips": "Draw a rounded oval body open on the right, with a small protrusion at the front.",
+    "similar_letters": ["ض", "س", "ش"]
+  },
+  {
+    "letter": "ض",
+    "name_arabic": "ضاد",
+    "name_english": "Dad",
+    "name_urdu": "ضاد",
+    "index": 15,
+    "position_forms": {
+      "isolated": "ض",
+      "initial": "ضـ",
+      "medial": "ـضـ",
+      "final": "ـض"
+    },
+    "description": "Same shape as Sad but with one dot above.",
+    "common_mistakes": "Forgetting the dot or placing it inside the loop.",
+    "tips": "Draw Sad's shape exactly, then add one dot above.",
+    "similar_letters": ["ص", "س", "ش"]
+  },
+  {
+    "letter": "ط",
+    "name_arabic": "طاء",
+    "name_english": "Ta (emphatic)",
+    "name_urdu": "طوئے",
+    "index": 16,
+    "position_forms": {
+      "isolated": "ط",
+      "initial": "طـ",
+      "medial": "ـطـ",
+      "final": "ـط"
+    },
+    "description": "A closed loop with a vertical stroke rising from the right side.",
+    "common_mistakes": "Not closing the loop or making the vertical stroke lean.",
+    "tips": "Draw a small closed oval, then add a straight vertical line rising from the right.",
+    "similar_letters": ["ظ"]
+  },
+  {
+    "letter": "ظ",
+    "name_arabic": "ظاء",
+    "name_english": "Dha (emphatic)",
+    "name_urdu": "ظوئے",
+    "index": 17,
+    "position_forms": {
+      "isolated": "ظ",
+      "initial": "ظـ",
+      "medial": "ـظـ",
+      "final": "ـظ"
+    },
+    "description": "Same shape as Ta (emphatic) but with one dot above the vertical stroke.",
+    "common_mistakes": "Missing the dot or placing it on the loop instead of the stroke.",
+    "tips": "Draw Ta (emphatic), then add one dot above the vertical stroke.",
+    "similar_letters": ["ط"]
+  },
+  {
+    "letter": "ع",
+    "name_arabic": "عين",
+    "name_english": "Ain",
+    "name_urdu": "عین",
+    "index": 18,
+    "position_forms": {
+      "isolated": "ع",
+      "initial": "عـ",
+      "medial": "ـعـ",
+      "final": "ـع"
+    },
+    "description": "A complex letter with an eye-like shape at the top and a curved tail below.",
+    "common_mistakes": "Making the opening too wide or the tail too short.",
+    "tips": "Draw a small open eye shape, then extend a curving tail downward and to the left.",
+    "similar_letters": ["غ"]
+  },
+  {
+    "letter": "غ",
+    "name_arabic": "غين",
+    "name_english": "Ghain",
+    "name_urdu": "غین",
+    "index": 19,
+    "position_forms": {
+      "isolated": "غ",
+      "initial": "غـ",
+      "medial": "ـغـ",
+      "final": "ـغ"
+    },
+    "description": "Same shape as Ain but with one dot above.",
+    "common_mistakes": "Forgetting the dot or placing it inside the eye shape.",
+    "tips": "Draw Ain's shape, then add one dot above the eye opening.",
+    "similar_letters": ["ع"]
+  },
+  {
+    "letter": "ف",
+    "name_arabic": "فاء",
+    "name_english": "Fa",
+    "name_urdu": "فے",
+    "index": 20,
+    "position_forms": {
+      "isolated": "ف",
+      "initial": "فـ",
+      "medial": "ـفـ",
+      "final": "ـف"
+    },
+    "description": "A circular head on the right with a flat tail extending left, and one dot above the head.",
+    "common_mistakes": "Making the circle too large or placing the dot inside.",
+    "tips": "Draw a small circle on the right, extend a horizontal tail to the left, then dot above the circle.",
+    "similar_letters": ["ق"]
+  },
+  {
+    "letter": "ق",
+    "name_arabic": "قاف",
+    "name_english": "Qaf",
+    "name_urdu": "قاف",
+    "index": 21,
+    "position_forms": {
+      "isolated": "ق",
+      "initial": "قـ",
+      "medial": "ـقـ",
+      "final": "ـق"
+    },
+    "description": "Similar to Fa but with two dots above and a deeper, rounder body that drops below the line.",
+    "common_mistakes": "Using one dot instead of two, or not extending below the baseline.",
+    "tips": "Draw a deep rounded cup that goes below the line, then add two dots above.",
+    "similar_letters": ["ف"]
+  },
+  {
+    "letter": "ك",
+    "name_arabic": "كاف",
+    "name_english": "Kaf",
+    "name_urdu": "کاف",
+    "index": 22,
+    "position_forms": {
+      "isolated": "ك",
+      "initial": "كـ",
+      "medial": "ـكـ",
+      "final": "ـك"
+    },
+    "description": "A letter resembling a reversed C with a small diagonal stroke inside.",
+    "common_mistakes": "Omitting the inner diagonal stroke or making it too large.",
+    "tips": "Draw a C-shape opening to the left, then add a small diagonal mark inside the upper area.",
+    "similar_letters": ["ل"]
+  },
+  {
+    "letter": "ل",
+    "name_arabic": "لام",
+    "name_english": "Lam",
+    "name_urdu": "لام",
+    "index": 23,
+    "position_forms": {
+      "isolated": "ل",
+      "initial": "لـ",
+      "medial": "ـلـ",
+      "final": "ـل"
+    },
+    "description": "A vertical stroke with a curved base that hooks to the right, like a shepherd's crook.",
+    "common_mistakes": "Not curving the base or making the stroke too short.",
+    "tips": "Draw a tall vertical line, then curve the bottom to the right like a hook.",
+    "similar_letters": ["ا", "ك"]
+  },
+  {
+    "letter": "م",
+    "name_arabic": "ميم",
+    "name_english": "Mim",
+    "name_urdu": "میم",
+    "index": 24,
+    "position_forms": {
+      "isolated": "م",
+      "initial": "مـ",
+      "medial": "ـمـ",
+      "final": "ـم"
+    },
+    "description": "A small circular shape with a tail dropping below the baseline.",
+    "common_mistakes": "Not closing the circle or making the tail too short.",
+    "tips": "Draw a small complete circle, then add a tail that drops below the baseline.",
+    "similar_letters": ["ن", "ه"]
+  },
+  {
+    "letter": "ن",
+    "name_arabic": "نون",
+    "name_english": "Nun",
+    "name_urdu": "نون",
+    "index": 25,
+    "position_forms": {
+      "isolated": "ن",
+      "initial": "نـ",
+      "medial": "ـنـ",
+      "final": "ـن"
+    },
+    "description": "A curved dish shape with one dot above, in its isolated form dipping below the baseline.",
+    "common_mistakes": "Placing the dot below or making the curve too flat.",
+    "tips": "Draw a rounded cup shape that dips below the line, with one dot centered above.",
+    "similar_letters": ["ب", "ت", "ث", "م"]
+  },
+  {
+    "letter": "ه",
+    "name_arabic": "هاء",
+    "name_english": "Ha",
+    "name_urdu": "ہے",
+    "index": 26,
+    "position_forms": {
+      "isolated": "ه",
+      "initial": "هـ",
+      "medial": "ـهـ",
+      "final": "ـه"
+    },
+    "description": "A letter with multiple forms — in isolation it looks like a figure-eight or two connected circles.",
+    "common_mistakes": "Not connecting the two loops properly or making unequal circles.",
+    "tips": "In isolation, draw two loops connected — a smaller one on top and a larger one on the bottom.",
+    "similar_letters": ["م", "ة"]
+  },
+  {
+    "letter": "و",
+    "name_arabic": "واو",
+    "name_english": "Waw",
+    "name_urdu": "واو",
+    "index": 27,
+    "position_forms": {
+      "isolated": "و",
+      "initial": "و",
+      "medial": "ـو",
+      "final": "ـو"
+    },
+    "description": "A small circle or oval with a tail curving downward and to the left.",
+    "common_mistakes": "Not adding the downward tail or making the head too large.",
+    "tips": "Draw a small circular head, then sweep a tail downward curving to the left.",
+    "similar_letters": ["ر", "ز"]
+  },
+  {
+    "letter": "ي",
+    "name_arabic": "ياء",
+    "name_english": "Ya",
+    "name_urdu": "یے",
+    "index": 28,
+    "position_forms": {
+      "isolated": "ي",
+      "initial": "يـ",
+      "medial": "ـيـ",
+      "final": "ـي"
+    },
+    "description": "A curved dish shape with two dots below, and in isolation a sweeping tail going left.",
+    "common_mistakes": "Placing dots above or using only one dot.",
+    "tips": "Draw a curve that sweeps to the left, then add two dots below symmetrically.",
+    "similar_letters": ["ب", "ت", "ث", "ن"]
+  }
+]
